@@ -1,0 +1,7 @@
+{
+  "name": "InternProof - Professional Internship Tracker",
+  "description": "High-scale industry-level platform for tracking internship contributions, modules, and learning logs with automated professional reports.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
